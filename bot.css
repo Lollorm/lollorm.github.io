@@ -19,3 +19,23 @@ table,tr,th,td{background:#001a0c !important;border-color:#39ff8855 !important}
 .Player-username::after{content:"_";animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.Player-username::after{animation:none}}
+/* solid profile picture */
+.avatar-container img,.PlayerIcon{
+  position:relative;
+  z-index:10000;
+  opacity:1 !important;
+  filter:none !important;
+  mix-blend-mode:normal !important;
+  background-color:#001a0c !important;
+}
+/* solid game boards and rating stats */
+.MiniGoban,.Goban,.GameHistoryTable,
+.RatingsChart,.RatingsChartByGame,.ratings-container,
+[class*="Chart"],[class*="chart"]{
+  position:relative;
+  z-index:1;
+  opacity:1 !important;
+  filter:none !important;
+  mix-blend-mode:normal !important;
+  background-color:#001a0c !important;
+}
