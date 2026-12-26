@@ -10,7 +10,7 @@ body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;bac
 body,body *:not(i):not(.fa):not(.fas):not(.far):not(.fab):not([class*="fa-"]):not([class*="ogs-"]){font-family:'Share Tech Mono','Courier New',monospace !important;color:#39ff88 !important;text-shadow:0 0 4px #39ff8866}
 a,a *:not(i):not(.fa):not(.fas):not(.far):not(.fab):not([class*="fa-"]):not([class*="ogs-"]){color:#b6ffcf !important}
 a:hover{background:#39ff8833 !important}
-input,textarea,select,button,.Card{background:#001a0c !important;border:1px solid #39ff88 !important;border-radius:0 !important}
+input,textarea,select,button,.Card{background:#001a0c66 !important;border:1px solid #39ff88 !important;border-radius:0 !important}
 table,tr,th,td{background:transparent !important;border-color:#39ff8855 !important}
 ::selection{background:#39ff88;color:#000}
 ::-webkit-scrollbar-thumb{background:#1c7f45}
@@ -28,3 +28,9 @@ table,tr,th,td{background:transparent !important;border-color:#39ff8855 !importa
 /* let the background show through the OGS page boxes */
 
 #main-content,#main-content>div,.MainSection{background:transparent !important}
+
+/* see-through panels, images and menus untouched */
+
+#main-content div:not([class*="Goban"]):not([class*="enu"]):not([class*="opover"]):not([class*="odal"]):not([class*="PlayerIcon"]){background-color:transparent !important}
+
+.NavBar{background:#001a0c66 !important}
