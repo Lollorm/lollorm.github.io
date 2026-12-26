@@ -21,7 +21,5 @@ table,tr,th,td{background:transparent !important;border-color:#39ff8855 !importa
 @media (prefers-reduced-motion:reduce){.Player-username::after{animation:none}}
 
 /* solid profile picture */
-.avatar-container img,.PlayerIcon{position:relative;z-index:3;opacity:1 !important;filter:none !important;mix-blend-mode:normal !important;background-color:#001a0c !important}
+.avatar-container img,.PlayerIcon{opacity:1 !important;filter:none !important;mix-blend-mode:normal !important;background-color:#001a0c !important}
 
-/* boards above the effects */
-.MiniGoban,.Goban{position:relative;z-index:3}
