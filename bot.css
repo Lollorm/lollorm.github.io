@@ -23,3 +23,9 @@ table,tr,th,td{background:transparent !important;border-color:#39ff8855 !importa
 /* solid profile picture */
 .avatar-container img,.PlayerIcon{opacity:1 !important;filter:none !important;mix-blend-mode:normal !important;background-color:#001a0c !important}
 
+
+/* solid game boards, menus stay on top */
+
+.MiniGoban,.Goban{position:relative;z-index:10000}
+
+.NavBar{position:relative;z-index:10001}
