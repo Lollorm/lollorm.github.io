@@ -31,3 +31,7 @@ table,tr,th,td{background:transparent !important;border-color:#39ff8855 !importa
 #main-content{-webkit-backface-visibility:visible !important;backface-visibility:visible !important}
 
 .MiniGoban{position:relative;z-index:10000}
+
+/* background for the top row: avatar and ratings */
+
+.avatar-and-ratings-row,.User .profile-card{background:radial-gradient(circle at 50% 35%,#0a3a3f,#000 90%) !important}
